@@ -18,7 +18,7 @@ def five(v):
 panels = [('burst_ms', '(a) Disturbance duration', 'ms', 0, 320, [0, 80, 160, 240, 320]),
           ('sup_tail_over_peak', '(b) Persistence: S tail / S peak', 'ratio', 0, 1.0, [0, .25, .5, .75, 1]),
           ('V0_max', '(c) Peak neutral displacement', '|V_0|/|V_1|', 0, 1.2, [0, .3, .6, .9, 1.2]),
-          ('nov_gt0.15', '(d) Share of cycles with e_N > 0.15 pu', 'share', 0, 1.0, [0, .25, .5, .75, 1])]
+          ('nov_gt0.15', '(d) Share of cycles with r_N > 0.15 pu', 'share', 0, 1.0, [0, .25, .5, .75, 1])]
 P = []
 for key, title, unit, lo, hi, ticks in panels:
     j = names.index(key)

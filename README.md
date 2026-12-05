@@ -66,11 +66,13 @@ python prepare_oscgrid.py      # data/oscgrid/u6400_recs.npz
 python make_features.py        # cache/: baseline features B1-B5
 python run_detection.py        # Table 6 (detection), pickup sensitivity
 python run_final.py            # Tables 7, 9, 10, Figs. 10 and 14 (about 30 min on 2 cores)
-python run_extra.py            # Table 8, Table 12, Figs. 12, 13 and 15
+python run_extra.py            # Table 8, Figs. 12, 13 and 15
+python timing.py               # Table 12: processing time of every step on all 236 records, with CPU and versions
 python paper_stats.py          # Figs. 8 and 11
 python oscgrid_calib.py        # Fig. 17
 python figure_data.py          # data of Figs. 6, 9 and 13
 python figs_waveforms.py       # Figs. 2, 3, 5 and 7
+python run_b1_order.py         # B1 statistics on the resampled record (Sections 4.7, 6.7) and fallback records (Section 6.4)
 python run_revision.py         # fold-level t-tests, Table 8 AUC, fused-model ablations (Table 10b),
                                # noise diagnostics, OscGrid detector checks, VT-gain test (about 60 min)
 python bo_window2.py ABC       # Section 6.9, Table 11: Bayesian search over 13 time-window parameters (about 2 h)
@@ -83,12 +85,14 @@ python charts_a.py && python charts_b.py && python charts_c.py && python charts_
 | --- | --- | --- |
 | Table 6 | `src/run_detection.py` | `results/detection_summary.json`, `results/detect_stats2.json` |
 | Tables 7, 9, 10; Figs. 10, 14 | `src/run_final.py` | `results/final.json` |
-| Tables 8, 12; Figs. 12, 13, 15 | `src/run_extra.py` | `results/extra.json` |
+| Table 8; Figs. 12, 13, 15 | `src/run_extra.py` | `results/extra.json` |
+| Table 12, Section 6.11 | `src/timing.py` | `results/timing.json` |
+| Sections 4.7, 6.4, 6.7 (B1 on the resampled record, fallback records) | `src/run_b1_order.py` | `results/b1_order.json` |
 | Figs. 8, 11 | `src/paper_stats.py` | `results/paper_stats.json` |
 | Fig. 17 | `src/oscgrid_calib.py` | `results/oscgrid_calibration.json` |
 | Section 6.9, Table 11, Fig. 16 | `src/bo_window2.py`, `src/window_example.py` | `results/window_search2.json`, `results/window_example.json` |
 | Figs. 6, 9, 13 | `src/figure_data.py` | `results/descriptor_dump.json`, `results/detect_example.json` |
-| Section 5.1 tests, Table 8, Table 10b, Sections 3.3, 4.2, 4.3, 6.1, 6.7, 6.11 | `src/run_revision.py` | `results/revision.json` |
+| Significance tests, Table 8, Table 10b, Sections 3.3, 4.2, 4.3, 6.1, 6.2, 6.6, 6.7 | `src/run_revision.py` | `results/revision.json` |
 | Figs. 2, 3, 5, 7 | `src/figs_waveforms.py` | `charts/png/fig_samples.png`, `fig_scenarios.png`, `fig_calibration.png`, `fig_maps.png` |
 | Fig. 1 | `src/dataset_example.py`, `charts/charts_e.py` | `results/dataset_example.json`, `charts/png/fig_dataset.png` |
 | Figs. 4, 6, 8–17 | `charts/*.py`, `charts/render.py` | `charts/png/fig_*.png` |

@@ -21,7 +21,7 @@ groups = {
     'Residual shape': ['crest', 'kurt', 'halfcycle_asym', 'dc_frac'],
     'Order spectrum': [n for n in names if n.startswith('ord_')] + ['nov_hf_frac'],
     'Inception angle': ['incep_cos', 'incep_sin'],
-    'Calibrated voltage': ['V0_pre', 'V0_max', 'V0_post', 'V0_delta', 'V2_max', 'Vmin_phase', 'Vmax_phase', 'V1_min', 'V1_post', 'Vnov_peak', 'Vnov_cycles', 'energised', 'onset_cycle'],
+    'Calibrated voltage and onset': ['V0_pre', 'V0_max', 'V0_post', 'V0_delta', 'V2_max', 'Vmin_phase', 'Vmax_phase', 'V1_min', 'V1_post', 'Vnov_peak', 'Vnov_cycles', 'energised', 'onset_cycle'],
     'Zero-sequence trajectory': [n for n in names if n.startswith('V0traj')],
     'Whole-record profile': [n for n in names if n.startswith(('novq', 'nov_gt', 'sup_gt', 'In_nov', 'Vnov_q', 'Vnov_gt', 'nov_max', 'novspec', 'tmpl'))],
 }

@@ -69,6 +69,7 @@ obsReveal('ch',s=>{
     subs.forEach((q,j)=>{const w=bw(q.n);
       el(s,'rect',{x:x,y:y,width:Math.max(w-1.5,1),height:18,rx:2,fill:shades[j]});
       if(w>18)T(x+w/2,y+12.5,q.n,{'text-anchor':'middle','font-size':9.5,'font-weight':700,fill:j<2?'#FFFFFF':HERO});
+      else T(x+w/2,y-3.5,q.n,{'text-anchor':'middle','font-size':8.5,'font-weight':700,fill:HERO});   // narrow segment: count above the bar
       x+=w});
     T(x+6,y+13,D.n_class[k],{'font-size':12,'font-weight':800,fill:TXT});
     T(bx0,y+32,D.defs[k],{'font-size':9.5,fill:LAB});

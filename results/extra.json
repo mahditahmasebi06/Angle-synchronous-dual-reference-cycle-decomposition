@@ -750,7 +750,7 @@
    "sd": 0.0031874237316812655,
    "n_features": 2
   },
-  "Calibrated voltage": {
+  "Calibrated voltage and onset": {
    "mean": 0.003139289467263362,
    "sd": 0.008769686225289088,
    "n_features": 13

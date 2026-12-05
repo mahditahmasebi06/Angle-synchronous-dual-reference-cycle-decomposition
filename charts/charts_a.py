@@ -110,7 +110,8 @@ for nm, key in rows:
                  else pat.format('AS-DRCD without angle resampling'))
         else:
             k = pat.format(key)
-        r.append(fin[k]['f1'][0])
+        v = fin[k]['f1_per_rep'][:5] if cn == 'CLEAN' else None   # clean column: the same 5 shuffles as the scenarios
+        r.append(sum(v) / len(v) if v else fin[k]['f1'][0])
     M.append(r)
 JS_ROB = r"""
 // ════ L16 · matrix heat ════ (representation × scenario; shade = macro-F1)
@@ -141,7 +142,7 @@ obsReveal('ch',s=>{
 });
 """
 write('fig_robustness', title='Robustness', h2='Angle resampling keeps the descriptors stable off nominal frequency',
-      sub='Event-grouped macro-F1 of models trained on original records and tested on transformed records (5 shuffles; clean column: 10)',
+      sub='Event-grouped macro-F1 of models trained on original records and tested on transformed records (all columns over the same 5 shuffles)',
       src='L16 MATRIX HEAT · PORCELAIN · TEST-TIME SCENARIOS OF SECTION 3.3',
       vw=820, vh=350, js=JS_ROB, data=dict(rows=[r for r, _ in rows], conds=[c for c, _ in conds], M=M))
 
