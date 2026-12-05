@@ -64,7 +64,7 @@ const DATA_IN={data};
 """
 
 
-JOURNAL = True   # Elsevier: the figure title goes in the caption, not on the figure itself
+JOURNAL = True   # journal style: the figure title goes in the caption, not on the figure itself
 
 
 def write(name, *, title, h2, sub, src, vw, vh, js, data, width=860, fs=None):

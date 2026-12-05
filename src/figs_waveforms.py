@@ -26,7 +26,7 @@ t = np.arange(1312) / 4096 * 1000
 OUT = os.environ.get('ASDRCD_FIG_PNG', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'charts', 'png')) + '/'
 
 
-JOURNAL = True   # Elsevier: the figure title goes in the caption, not on the figure itself
+JOURNAL = True   # journal style: the figure title goes in the caption, not on the figure itself
 
 
 def head(fig, title, sub):

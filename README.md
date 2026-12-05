@@ -2,7 +2,7 @@
 
 Code for the manuscript *"Angle-synchronous dual-reference cycle decomposition with line-voltage
 self-calibration for incipient fault detection and classification in resonant-earthed overhead distribution
-networks"* (submitted to the International Journal of Electrical Power & Energy Systems).
+networks"*.
 
 AS-DRCD detects and classifies incipient faults in substation waveform records. The labelled field records used
 to develop and evaluate it come from overhead lines of 10 kV, 50 Hz networks earthed through arc-suppression
