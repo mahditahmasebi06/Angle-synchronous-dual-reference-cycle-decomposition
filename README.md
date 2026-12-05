@@ -1,10 +1,15 @@
 # Angle-synchronous dual-reference cycle decomposition (AS-DRCD)
 
 Code for the manuscript *"Angle-synchronous dual-reference cycle decomposition with line-voltage
-self-calibration for incipient fault detection and classification in distribution networks"*
-(submitted to the International Journal of Electrical Power & Energy Systems).
+self-calibration for incipient fault detection and classification in resonant-earthed overhead distribution
+networks"* (submitted to the International Journal of Electrical Power & Energy Systems).
 
-AS-DRCD detects and classifies incipient faults in substation waveform records:
+AS-DRCD detects and classifies incipient faults in substation waveform records. The labelled field records used
+to develop and evaluate it come from overhead lines of 10 kV, 50 Hz networks earthed through arc-suppression
+(Petersen) coils, where arcing earth faults often extinguish and reignite before they become permanent; the
+line-voltage self-calibration is designed to keep the zero-sequence voltage of these earth faults. The method
+makes no assumption specific to overhead lines or cables, but cable feeders and other earthing methods have not
+been tested.
 
 | Stage | Step | Settings used in the paper |
 | --- | --- | --- |
@@ -41,7 +46,9 @@ The SVG charts are rendered with Playwright (`pip install playwright && playwrig
 
 ## Data
 
-1. **Field incipient-fault dataset** (Xiong et al.; 236 records, SIF/MIF/PF/TD, 12 subtypes):
+1. **Field incipient-fault dataset** (Xiong et al., IEEE Trans. Smart Grid 2020; 236 records, SIF/MIF/PF/TD,
+   12 subtypes; recorded in July 2016 on 103 overhead lines of 10 kV, 50 Hz networks earthed through
+   arc-suppression coils; 4 cycles before and 12 cycles after the trigger at 4096 Hz):
    clone <https://github.com/xiongsiheng/Incipient-fault-waveform-dataset> into `data/`
    (IEEE DataPort: <https://doi.org/10.21227/bwjy-7e05>).
 2. **OscGrid** (independent recordings, used for the calibration and false-detection checks): download
