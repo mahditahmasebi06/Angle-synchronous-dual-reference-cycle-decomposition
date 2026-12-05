@@ -18,10 +18,10 @@ HEAD = r"""<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{title}</title>
 <style>
-  :root{{--bg:#F7F2EB;--ink:#081F5C;--muted:rgba(8,31,92,.60);--faint:rgba(8,31,92,.32);--grid:rgba(8,31,92,.16)}}
+  :root{{--bg:#FFFFFF;--ink:#081F5C;--muted:rgba(8,31,92,.60);--faint:rgba(8,31,92,.32);--grid:rgba(8,31,92,.16)}}
   *{{margin:0;padding:0;box-sizing:border-box}}
   body{{background:#FFFFFF;font-family:'Inter',sans-serif;color:var(--ink);padding:0;-webkit-font-smoothing:antialiased}}
-  .card{{background:var(--bg);border-radius:24px;padding:{pad};width:{width}px}}
+  .card{{background:var(--bg);padding:{pad};width:{width}px}}
   h2{{font-weight:700;font-size:{h2}px;letter-spacing:-.02em;margin-bottom:3px}}
   .sub{{font-size:{sub}px;color:var(--muted);margin-bottom:10px;line-height:1.45}}
   .src{{font-size:{src}px;color:var(--faint);margin-top:8px;letter-spacing:.08em;font-weight:600}}
@@ -37,7 +37,7 @@ HEAD = r"""<!doctype html>
 </div>
 <script>
 // ── PORCELAIN role tokens (color-presets.js) ──
-const BG='#F7F2EB',PAPER='#F7F2EB',TXT='#081F5C',INK='#081F5C',MUT='rgba(8,31,92,.60)',MUTED='rgba(8,31,92,.60)',LAB='rgba(8,31,92,.72)',FAINT='rgba(8,31,92,.32)';
+const BG='#FFFFFF',PAPER='#FFFFFF',TXT='#081F5C',INK='#081F5C',MUT='rgba(8,31,92,.60)',MUTED='rgba(8,31,92,.60)',LAB='rgba(8,31,92,.72)',FAINT='rgba(8,31,92,.32)';
 const FLOOR='rgba(8,31,92,.24)',QUIET='rgba(8,31,92,.15)',TRACK='rgba(8,31,92,.12)',GRID='rgba(8,31,92,.16)';
 const DATA='#334EAC',DATA2='#7096D1',HERO='#081F5C',FAINTDATA='#BAD6EB',BEAD='#7096D1';
 const CAT4=['#081F5C','#334EAC','#7096D1','#BAD6EB'],HEAT=['#334EAC','#7096D1','#BAD6EB'];

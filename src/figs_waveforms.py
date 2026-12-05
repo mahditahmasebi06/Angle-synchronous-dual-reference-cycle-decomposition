@@ -7,7 +7,7 @@ from matplotlib.colors import LinearSegmentedColormap
 import carm, evaluate as E
 from scenarios import add_noise, shift_freq
 
-BG = '#F7F2EB'; TXT = '#081F5C'; HERO = '#081F5C'; DATA = '#334EAC'; DATA2 = '#7096D1'; FAINTD = '#BAD6EB'
+BG = '#FFFFFF'; TXT = '#081F5C'; HERO = '#081F5C'; DATA = '#334EAC'; DATA2 = '#7096D1'; FAINTD = '#BAD6EB'
 MUT = (8 / 255, 31 / 255, 92 / 255, .60); FAINT = (8 / 255, 31 / 255, 92 / 255, .32); GRIDC = (8 / 255, 31 / 255, 92 / 255, .12)
 PH = [HERO, DATA, DATA2]
 RAMP = LinearSegmentedColormap.from_list('porcelain', [BG, '#D0E3FF', '#BAD6EB', '#7096D1', '#334EAC', '#081F5C'])
